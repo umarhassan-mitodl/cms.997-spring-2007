@@ -1,0 +1,48 @@
+{
+  "term": "Spring",
+  "year": "2007",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Fine Arts",
+      "Media Studies"
+    ],
+    [
+      "Fine Arts",
+      "Performance Arts"
+    ]
+  ],
+  "legacy_uid": "6f67754b-6ce0-3e22-0101-0a3e38598a8a",
+  "instructors": {
+    "content": [
+      "a6e5affd-00e1-a85c-9917-e7daeb435aa4"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "4821da40-c3f0-5802-4ae8-748b3efaaeed",
+    "website": "cms-997-topics-in-comparative-media-american-pro-wrestling-spring-2007"
+  },
+  "course_title": "Topics in Comparative Media: American Pro Wrestling",
+  "hide_download": true,
+  "course_description": "This class will explore the cultural history and media industry surrounding the masculine drama of professional wrestling. Beginning with wrestling's roots in sport and carnival, the class examines how new technologies and changes in the television industry led to evolution for pro wrestling style and promotion and how shifts in wrestling characters demonstrate changes in the depiction of American masculinity. The class will move chronologically in an examination of how wrestling characters and performances have changed, focusing particularly on the 1950s to the present. Students may have previous knowledge of wrestling but are not required to, nor are they required to be a fan (although it is certainly not discouraged, either).\n\nSpecial thanks to the WWE for allowing us to use various materials and for their participation and help with the course.\n",
+  "department_numbers": [
+    "CMS-W"
+  ],
+  "extra_course_numbers": "CMS.602",
+  "primary_course_number": "CMS.997",
+  "course_image_thumbnail": {
+    "content": "82a7c50b-0f1f-d482-5d0b-f962a656f002",
+    "website": "cms-997-topics-in-comparative-media-american-pro-wrestling-spring-2007"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Written Assignments"
+  ],
+  "site_uid": "fb1bd18b-368e-4fc9-85b4-22076d370ad8",
+  "site_short_id": "cms.997-spring-2007",
+  "site_url_path": "courses/cms-997-topics-in-comparative-media-american-pro-wrestling-spring-2007",
+  "title": "Course Metadata"
+}
