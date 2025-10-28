@@ -1,7 +1,5 @@
 ---
 content_type: page
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: ''
 title: Assignments
@@ -11,7 +9,7 @@ uid: c2bde1e3-b0f0-0eb1-3232-e73d5df4a3ee
 Class Blog
 ----------
 
-The class built a course blog, which can be accessed [here](http://mitcmsprowrestling.blogspot.com/).
+The class built a course blog, which can be accessed {{% resource_link "34e17de1-3e11-4b9d-9530-400332d95ab4" "here" %}}.
 
 Term Paper
 ----------

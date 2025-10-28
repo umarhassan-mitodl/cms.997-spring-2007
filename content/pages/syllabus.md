@@ -1,7 +1,5 @@
 ---
 content_type: page
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: ''
 title: Syllabus
@@ -130,4 +128,4 @@ World Wrestling Entertainment has taken an active interest in this course and ar
 Note on Plagiarism
 ------------------
 
-Plagiarism - use of another's intellectual work without acknowledgement - is a serious offense. It is the policy of the Literature Faculty that students who plagiarize will receive an **F** in the subject, and that the instructor will forward the case to the Committee on Discipline. Full acknowledgement for all information obtained from sources outside the classroom must be clearly stated in all written work submitted. All ideas, arguments, and direct phrasings taken from someone else's work must be identified and properly footnoted. Quotations from other sources must be clearly marked as distinct from the student's own work. For further guidance on the proper forms of attribution, consult the style guides available in the Writing and Communication Center, in the Stata Center, and the [MIT Web site on Plagiarism](http://cmsw.mit.edu/writing-and-communication-center/avoiding-plagiarism/) located at: [Citing and Using Sources](http://humanistic.mit.edu/wcc/avoidingplagiarism).
+Plagiarism - use of another's intellectual work without acknowledgement - is a serious offense. It is the policy of the Literature Faculty that students who plagiarize will receive an **F** in the subject, and that the instructor will forward the case to the Committee on Discipline. Full acknowledgement for all information obtained from sources outside the classroom must be clearly stated in all written work submitted. All ideas, arguments, and direct phrasings taken from someone else's work must be identified and properly footnoted. Quotations from other sources must be clearly marked as distinct from the student's own work. For further guidance on the proper forms of attribution, consult the style guides available in the Writing and Communication Center, in the Stata Center, and the {{% resource_link "085d078c-ac0c-408d-ad24-0a785dcca8af" "MIT Web site on Plagiarism" %}} located at: {{% resource_link "a8b6aa3c-f557-41ca-b57d-23aff8356b0f" "Citing and Using Sources" %}}.

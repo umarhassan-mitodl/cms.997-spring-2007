@@ -4,10 +4,9 @@ description: New image Upload
 file: /courses/cms-997-topics-in-comparative-media-american-pro-wrestling-spring-2007/82a7c50b0f1fd4825d0bf962a656f002_cms-997s07-th.jpg
 file_size: 14565
 file_type: image/jpeg
-hide_download: true
-hide_download_original: null
 image_metadata:
-  caption: WWE Raw tonight! (Image courtesy of [Dwyatt1](http://flickr.com/photos/fightline/).)
+  caption: WWE Raw tonight! (Image courtesy of {{% resource_link "b858d591-932a-419a-9446-48ea1b0288d9"
+    "Dwyatt1" %}}.)
   credit: ''
   image-alt: A neon sign announces WWE Raw.
 learning_resource_types: []
